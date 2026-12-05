@@ -29,6 +29,7 @@ the clearer the use case, the more fun it is to build, and the longer I keep imp
 - 🧰 Developer tools (a code editor, among others)
 - 🛡️ Disaster information (earthquakes, tsunamis, weather)
 - 🌐 Web services (published on Vercel)
+- ⛏️ Minecraft mods — developed under [craft-mods](https://github.com/craft-mods)
 
 ## 🚀 Public Projects
 
@@ -41,6 +42,8 @@ the clearer the use case, the more fun it is to build, and the longer I keep imp
 | ⌨️ [YoruKana IME](https://github.com/i-mabu/yorukana-ime) | A fully offline Japanese input method editor | `Kotlin` |
 | 🕐 [Yoru Clock](https://github.com/i-mabu/yoru-clock) | Clock, alarm, timer, and stopwatch in one app | `Kotlin` |
 | 📁 [FileXplorer](https://github.com/i-mabu/filexplorer-android) | A Google Files-style Android file manager | `Kotlin` |
+| 📝 [Touwa Editor](https://github.com/i-mabu/touwa-editor) | An Electron-based desktop code editor | `TypeScript` |
+| ⛏️ [rpgmod](https://github.com/craft-mods/rpgmod) | An RPG mod for Minecraft Forge: levels, mana, and mythril | `Java` |
 
 [→ See all public repositories](https://github.com/i-mabu?tab=repositories)
 [→ See the mabu-works repositories](https://github.com/orgs/mabu-works/repositories)
@@ -55,19 +58,22 @@ I publish web services under the development organization [mabu-works](https://g
 | 🖼️ [Make It a Quote](https://miaq.vercel.app) | Quote image maker |
 | 💬 [Topic Gacha](https://wadaiya.vercel.app) | Random conversation topics |
 | 🎮 [Mabusaba Official Site](https://mabusaba.vercel.app) | Official site of the "Mabusaba" community |
+| 🚃 [densha](https://densha.vercel.app) | A general train and Shinkansen information site |
+| 🛡️ [AEGIS Official Site](https://aegis-signal.vercel.app) | Official site of the AEGIS disaster-prevention assistant |
 
-All 24 services are listed on the personal site.
+All published web services are listed on the personal site.
 
 ## 🏢 Organizations
 
-Development is split across four organizations.
+Development is split across five organizations.
 
 | Organization | Description |
 | --- | --- |
-| 🌐 [mabu-works](https://github.com/mabu-works) | Web services — 24 services published on Vercel |
+| 🌐 [mabu-works](https://github.com/mabu-works) | Web services, published on Vercel |
 | 🤖 [mabu-bots](https://github.com/mabu-bots) | Discord bots |
 | 🛡️ [aegis-app](https://github.com/aegis-app) | The AEGIS disaster-prevention assistant |
 | 🚃 [trasyi](https://github.com/trasyi) | T.R.A.S.Y.I, a train location sharing system |
+| ⛏️ [craft-mods](https://github.com/craft-mods) | Original Minecraft mods |
 
 ## 🎮 Community "Mabusaba"
 

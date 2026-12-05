@@ -29,6 +29,7 @@ Discord Bot、Androidアプリ、デスクトップアプリ、開発者向け�
 - 🧰 開発者向けツール（エディタなど）
 - 🛡️ 防災情報アプリ（地震・津波・天気）
 - 🌐 Webサービス（Vercel で公開中）
+- ⛏️ Minecraft Mod（開発組織 [craft-mods](https://github.com/craft-mods)）
 
 ## 🚀 公開プロジェクト
 
@@ -41,6 +42,8 @@ Discord Bot、Androidアプリ、デスクトップアプリ、開発者向け�
 | ⌨️ [よるかな IME](https://github.com/i-mabu/yorukana-ime) | 完全オフラインで動く日本語入力IME | `Kotlin` |
 | 🕐 [よる時計](https://github.com/i-mabu/yoru-clock) | 時計・アラーム・タイマー・ストップウォッチの時計アプリ | `Kotlin` |
 | 📁 [FileXplorer](https://github.com/i-mabu/filexplorer-android) | Google Files風のAndroidファイルマネージャー | `Kotlin` |
+| 📝 [Touwa Editor](https://github.com/i-mabu/touwa-editor) | Electron製デスクトップコードエディタ | `TypeScript` |
+| ⛏️ [rpgmod](https://github.com/craft-mods/rpgmod) | レベル・マナ・ミスリルを追加するMinecraft Forge向けRPG Mod | `Java` |
 
 [→ すべての公開リポジトリを見る](https://github.com/i-mabu?tab=repositories)
 [→ mabu-works のリポジトリを見る](https://github.com/orgs/mabu-works/repositories)
@@ -55,19 +58,22 @@ Discord Bot、Androidアプリ、デスクトップアプリ、開発者向け�
 | 🖼️ [Make It a Quote](https://miaq.vercel.app) | 引用画像メーカー |
 | 💬 [話題ガチャ](https://wadaiya.vercel.app) | 会話の話題をランダムに表示 |
 | 🎮 [まぶ鯖公式サイト](https://mabusaba.vercel.app) | コミュニティ「まぶ鯖」の公式サイト |
+| 🚃 [densha](https://densha.vercel.app) | 電車・新幹線の総合情報サイト |
+| 🛡️ [AEGIS公式サイト](https://aegis-signal.vercel.app) | 防災アシスタント「AEGIS」の公式サイト |
 
-全24サービスは個人サイトにまとめています。
+公開中のWebサービスは個人サイトにまとめています。
 
 ## 🏢 組織
 
-開発は4つの組織に分けて行っています。
+開発は5つの組織に分けて行っています。
 
 | 組織 | 説明 |
 | --- | --- |
-| 🌐 [mabu-works](https://github.com/mabu-works) | Web サービスの開発組織（24サービスを Vercel で公開） |
+| 🌐 [mabu-works](https://github.com/mabu-works) | Web サービスの開発組織（Vercel で公開） |
 | 🤖 [mabu-bots](https://github.com/mabu-bots) | Discord Bot の開発組織 |
 | 🛡️ [aegis-app](https://github.com/aegis-app) | 防災アシスタント「AEGIS」の開発組織 |
 | 🚃 [trasyi](https://github.com/trasyi) | 列車位置共有システム「T.R.A.S.Y.I」の開発組織 |
+| ⛏️ [craft-mods](https://github.com/craft-mods) | 自作Minecraft Modの開発組織 |
 
 ## 🎮 コミュニティ「まぶ鯖」
 
