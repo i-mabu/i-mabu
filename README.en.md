@@ -37,8 +37,10 @@ the clearer the use case, the more fun it is to build, and the longer I keep imp
 | --- | --- | --- |
 | 🧩 [FORGE](https://github.com/mabu-bots/forgebot) | An extensible Discord bot that assembles server automation from Blueprints | `TypeScript` |
 | 🤖 [mabubot](https://github.com/mabu-bots/mabubot) | A multi-purpose bot for the "Mabusaba" Discord community | `TypeScript` |
-| 🔊 [p1228](https://github.com/mabu-bots/p1228) | A Discord bot system with VOICEVOX text-to-speech and AI features (TypeScript implementation) | `TypeScript` |
+| 🔊 [p1228](https://github.com/mabu-bots/p1228) | A Discord bot system for the "Yonagi" server: five bots (VOICEVOX text-to-speech, AI, server automation, official-site integration) working together | `TypeScript` |
 | 🛡️ [AEGIS Android](https://github.com/aegis-app/aegis-android) | A disaster-prevention app: earthquakes, tsunamis, and weather at a glance | `Kotlin` |
+| 🛡️ [AEGIS Bot / A.A.S](https://github.com/aegis-app/aegis-bot) | A disaster-prevention bot posting earthquakes, tsunamis, and weather to Discord, fed by the A.A.S data hub (67 master datasets) | `TypeScript` |
+| 🚃 [T.R.A.S.Y.I](https://github.com/trasyi) | A train location sharing system (Android app + hub) that shares ride status from GPS and timetables | `Kotlin` |
 | ⌨️ [YoruKana IME](https://github.com/i-mabu/yorukana-ime) | A fully offline Japanese input method editor | `Kotlin` |
 | 🕐 [Yoru Clock](https://github.com/i-mabu/yoru-clock) | Clock, alarm, timer, and stopwatch in one app | `Kotlin` |
 | 📁 [FileXplorer](https://github.com/i-mabu/filexplorer-android) | A Google Files-style Android file manager | `Kotlin` |
@@ -60,6 +62,8 @@ I publish web services under the development organization [mabu-works](https://g
 | 🎮 [Mabusaba Official Site](https://mabusaba.vercel.app) | Official site of the "Mabusaba" community |
 | 🚃 [densha](https://densha.vercel.app) | A general train and Shinkansen information site |
 | 🛡️ [AEGIS Official Site](https://aegis-signal.vercel.app) | Official site of the AEGIS disaster-prevention assistant |
+| 🖥️ [rimoya](https://rimoya.vercel.app) | Browser screen sharing and remote control with a 6-digit code |
+| 🌙 [Yonagi Official Site](https://yanagisaba.pages.dev) | Official site of the "Yonagi" community (opening December 28, 2026) |
 
 All published web services are listed on the personal site.
 
@@ -84,13 +88,19 @@ Lurkers and first-time visitors are welcome.
 - 🐦 Official X: [@mabu_saba](https://x.com/mabu_saba)
 - 📝 Official note: [note.com/mabu_saba](https://note.com/mabu_saba)
 
+## 🌙 Community "Yonagi"
+
+A Discord community opening on December 28, 2026, home to the five bots of the p1228 text-to-speech system.
+
+- 🌐 Official site: [yanagisaba.pages.dev](https://yanagisaba.pages.dev)
+
 ## 🛠️ Tech Stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,kotlin,java,cs,cpp,go,python,js,html,react,vite,electron,docker&perline=10&theme=dark" alt="Tech stack" />
 </p>
 
-`TypeScript` · `Kotlin` · `Java` · `C#` · `C++` · `Go` · `Python` · `JavaScript` · `HTML` · `React` · `Next.js` · `Vercel` · `Vite` · `Electron` · `discord.js` · `VOICEVOX` · `Monaco Editor` · `SQLite` · `Docker`
+`TypeScript` · `Kotlin` · `Java` · `C#` · `C++` · `Go` · `Python` · `JavaScript` · `HTML` · `React` · `Next.js` · `Vercel` · `Cloudflare` · `Vite` · `Electron` · `discord.js` · `VOICEVOX` · `Monaco Editor` · `SQLite` · `Docker`
 
 The stack changes per project — the tool follows the idea, not the other way around.
 
