@@ -38,11 +38,11 @@ Finished work ships with tests and automation so "it still works" stays verifiab
 | 🌐 [mabu-works / web](https://github.com/mabu-works/web) | Monorepo of web services: 25 web apps published from a personal-site hub | `TypeScript` |
 | 🤖 [mabu-bots](https://github.com/mabu-bots) | Development organization for Discord bots: community management and automation | `TypeScript` |
 | 🛡️ [atlas-earth-signal](https://github.com/atlas-earth-signal) | "ATLAS", a disaster-information system aggregating earthquakes, tsunamis, and weather for Discord, web, and broadcast overlays | `TypeScript` |
-| 🚃 [trasyi](https://github.com/i-mabu/trasyi) | Train location sharing from GPS and timetables (hub + web + Android) | `TypeScript` / `Kotlin` |
-| 🔊 [nightcalm](https://github.com/i-mabu/nightcalm) | Five cooperating Discord bots for the "Yanagi" community: VOICEVOX text-to-speech, AI, server automation, and site integration | `TypeScript` |
+| 🚃 [trasyi](https://github.com/trasyi) | Train location sharing from GPS and timetables (hub + web + Android) | `TypeScript` / `Kotlin` |
+| 🔊 nightcalm | Five cooperating Discord bots for the "Yanagi" community: VOICEVOX text-to-speech, AI, server automation, and site integration | `TypeScript` |
 | 🖥️ [sabakan](https://github.com/i-mabu/sabakan) | Self-hosted server management portal plus self-monitoring guard, shipped as single binaries | `TypeScript` |
 | 🧰 [server-console](https://github.com/i-mabu/server-console) | Zero-dependency server monitoring portal and guard (Python standard library only) | `Python` |
-| 📣 [sabanpu](https://github.com/i-mabu/sabanpu) | Discord community-activity bot: board bump detection, reminders, and topic prompts | `Python` |
+| 📣 sabanpu | Discord community-activity bot: board bump detection, reminders, and topic prompts | `Python` |
 | 📝 [Touwa Editor](https://github.com/i-mabu/touwa-editor) | An Electron-based desktop code editor | `TypeScript` |
 
 [→ See all public repositories](https://github.com/i-mabu?tab=repositories)
