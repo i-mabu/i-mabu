@@ -1,104 +1,106 @@
 <div align="center">
 
-# まぶ / Mabu
+# Mabu / まぶ
 
-### 作りたいものを、実際に動くものに。
+### Turning "I want to build this" into something that actually runs.
 
-Discord Bot、防災情報システム、Webサービス、サーバー運用ツール、Windows向けツール。
-ジャンルを固定せず、**必要になった技術を取り入れながら**個人開発をしています。
+Discord bots, disaster-information systems, web services, server operations tools, and Windows tools.
+I build as an independent developer, **picking up whatever technology the project needs**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-i--mabu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/i-mabu)
 [![X](https://img.shields.io/badge/X-@xx__mabu__xx-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/xx_mabu_xx)
 [![Web](https://img.shields.io/badge/Web-mabu.vercel.app-0f766e?style=for-the-badge&logo=vercel&logoColor=white)](https://mabu.vercel.app)
 
-**日本語** · [English](README.en.md)
+[English](README.md) | [日本語](README.ja.md)
 
 </div>
 
 ---
 
-## 👋 自己紹介
+## 👋 About
 
-「これ作ってみたい」と思ったものを、まず動く形にする個人開発者です。
+I build the things I want to use, and I start by making them work.
 
-サーバーで常時動くBot、毎日使うWebサービス、自分の作業を楽にするツール——
-使う場面がはっきりしているものほど、作るのが楽しく、長く育てられます。
-完成したものはテストと自動化で「壊れていないこと」を確認できる状態にして公開しています。
+Bots that run around the clock, web services used every day, tools that make my own work easier —
+the clearer the use case, the more fun it is to build, and the longer I keep improving it.
+Finished work ships with tests and automation so "it still works" stays verifiable.
 
-- 🤖 Discord Bot（コミュニティ運営・読み上げ・自動化）
-- 🛡️ 防災情報システム（地震・津波・天気の集約と配信）
-- 🌐 Webサービス（Vercel / Cloudflare で公開中）
-- 🖥️ サーバー監視・管理ツール（セルフホスト前提、安全な既定値）
-- 🚃 列車位置共有（GPSと時刻表による乗車状況の共有）
-- 🪟 Windows向けデスクトップツール
+- 🤖 Discord bots (community management, text-to-speech, automation)
+- 🛡️ Disaster information (aggregating and delivering earthquakes, tsunamis, and weather)
+- 🌐 Web services (published on Vercel / Cloudflare)
+- 🖥️ Server monitoring and management tools (self-hosted, safe defaults)
+- 🚃 Train location sharing (ride status from GPS and timetables)
+- 🪟 Windows desktop tools
 
-## 🚀 主なプロジェクト
+## 🚀 Featured Projects
 
-| プロジェクト | 説明 | 主な言語 |
+| Project | Description | Main languages |
 | --- | --- | --- |
-| 🌐 [mabu-works / web](https://github.com/mabu-works/web) | Webサービス群のモノレポ。個人サイトを拠点に25のWebアプリを公開 | `TypeScript` |
-| 🤖 [mabu-bots](https://github.com/mabu-bots) | Discord Bot の開発組織。コミュニティ運営・自動化Bot群 | `TypeScript` |
-| 🛡️ [atlas-earth-signal](https://github.com/atlas-earth-signal) | 防災情報システム「ATLAS」。地震・津波・天気等を集約し、Discord・Web・配信画面へ届ける | `TypeScript` |
-| 🚃 [trasyi](https://github.com/trasyi) | GPSと時刻表から列車の乗車状況を共有する、列車位置共有システム（hub + Web + Android） | `TypeScript` / `Kotlin` |
-| 🔊 nightcalm | Discordコミュニティ「夜凪」向けに5つのBot（VOICEVOX読み上げ・AI・サーバー自動化・公式サイト連携）が連携して動くBotシステム | `TypeScript` |
-| 🖥️ [sabakan](https://github.com/i-mabu/sabakan) | セルフホストのサーバー管理ポータル＋自己監視ガード（単一バイナリ配布） | `TypeScript` |
-| 🧰 [server-console](https://github.com/i-mabu/server-console) | 依存ゼロ（Python標準ライブラリのみ）のサーバー監視ポータル＋ガード | `Python` |
-| 📣 sabanpu | Discordサーバー活発化支援Bot（掲示板bump検知・リマインダー・話題投下） | `Python` |
-| 📝 [Touwa Editor](https://github.com/i-mabu/touwa-editor) | Electron製デスクトップコードエディタ | `TypeScript` |
+| 🌐 [mabu-works / web](https://github.com/mabu-works/web) | Monorepo of web services: 25 web apps published from a personal-site hub | `TypeScript` |
+| 🤖 [mabu-bots](https://github.com/mabu-bots) | Development organization for Discord bots: community management and automation | `TypeScript` |
+| 🛡️ [atlas-earth-signal](https://github.com/atlas-earth-signal) | "ATLAS", a disaster-information system aggregating earthquakes, tsunamis, and weather for Discord, web, and broadcast overlays | `TypeScript` |
+| 🚃 [trasyi](https://github.com/trasyi) | Train location sharing from GPS and timetables (hub + web + Android) | `TypeScript` / `Kotlin` |
+| 🔊 [nightcalm](https://github.com/i-mabu/nightcalm) (public) | Five cooperating Discord bots for the "Yanagi" community: VOICEVOX text-to-speech, AI, server automation, and site integration | `TypeScript` |
+| 🖥️ [sabakan](https://github.com/i-mabu/sabakan) | Self-hosted server management portal plus self-monitoring guard, shipped as single binaries | `TypeScript` |
+| 🧰 [server-console](https://github.com/i-mabu/server-console) | Zero-dependency server monitoring portal and guard (Python standard library only) | `Python` |
+| 📣 [sabanpu](https://github.com/i-mabu/sabanpu) (public) | Discord community-activity bot: board bump detection, reminders, and topic prompts | `Python` |
+| 📝 [Touwa Editor](https://github.com/i-mabu/touwa-editor) | An Electron-based desktop code editor | `TypeScript` |
+| 🧺 [kigaketto](https://github.com/kigaketto) | "Thoughtful tools, in your pocket." Small purpose-built tool collections (Windows resident tools, files, Discord/streaming/creation, Android, dev/ops; 48 tools in all) | `Python` / `HTML` / `Java` |
 
-[→ すべての公開リポジトリを見る](https://github.com/i-mabu?tab=repositories)
+[→ See all public repositories](https://github.com/i-mabu?tab=repositories)
 
-## 🏢 組織
+## 🏢 Organizations
 
-| 組織 | 説明 |
+| Organization | Description |
 | --- | --- |
-| 🌐 [mabu-works](https://github.com/mabu-works) | Webサービスの開発組織（Vercel で公開） |
-| 🤖 [mabu-bots](https://github.com/mabu-bots) | Discord Bot の開発組織 |
-| 🛡️ [atlas-earth-signal](https://github.com/atlas-earth-signal) | 防災情報システム「ATLAS」の開発組織 |
-| 🚃 [trasyi](https://github.com/trasyi) | 列車位置共有システム「Trasyi」の開発組織 |
+| 🌐 [mabu-works](https://github.com/mabu-works) | Web services, published on Vercel |
+| 🤖 [mabu-bots](https://github.com/mabu-bots) | Discord bots |
+| 🛡️ [atlas-earth-signal](https://github.com/atlas-earth-signal) | "ATLAS", the disaster-information system |
+| 🚃 [trasyi](https://github.com/trasyi) | Development organization for "Trasyi", the train location sharing system |
+| 🧺 [kigaketto](https://github.com/kigaketto) | Development organization for "Kigaketto", small handy-tool collections |
 
-## 🎮 コミュニティ
+## 🎮 Communities
 
-Discordコミュニティ「まぶさば」と「夜凪」を運営しています。
-まぶさばは自分のペースで楽しめる公開コミュニティで、初見・ROM専・覗くだけの参加も歓迎です。
+I run the Discord communities "Mabusaba" and "Yanagi".
+Mabusaba is a public community to enjoy at your own pace — lurkers and first-time visitors are welcome.
 
-- 💬 まぶさば Discord: [discord.gg/GKkW4wCAVp](https://discord.gg/GKkW4wCAVp)
-- 🌐 まぶさば公式サイト: [mabusaba.vercel.app](https://mabusaba.vercel.app)
-- 🐦 まぶさば公式X: [@mabu_saba](https://x.com/mabu_saba)
-- 🌙 夜凪公式サイト: [yanagisaba.pages.dev](https://yanagisaba.pages.dev)
+- 💬 Mabusaba Discord: [discord.gg/GKkW4wCAVp](https://discord.gg/GKkW4wCAVp)
+- 🌐 Mabusaba official site: [mabusaba.vercel.app](https://mabusaba.vercel.app)
+- 🐦 Mabusaba official X: [@mabu_saba](https://x.com/mabu_saba)
+- 🌙 Yanagi official site: [yanagisaba.pages.dev](https://yanagisaba.pages.dev)
 
-## 🛠️ 技術スタック
+## 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,kotlin,java,python,js,html,react,vite,electron,docker&perline=10&theme=dark" alt="技術スタック" />
+  <img src="https://skillicons.dev/icons?i=ts,kotlin,java,python,js,html,react,vite,electron,docker&perline=10&theme=dark" alt="Tech stack" />
 </p>
 
 `TypeScript` · `Kotlin` · `Java` · `Python` · `JavaScript` · `HTML` · `React` · `Next.js` · `Vercel` · `Cloudflare` · `Vite` · `Electron` · `discord.js` · `VOICEVOX` · `SQLite` · `Docker`
 
-作りたいものに合わせて道具を選ぶので、スタックはプロジェクトごとに変わります。
+The stack changes per project — the tool follows the idea, not the other way around.
 
-## 🧭 開発スタイル
+## 🧭 How I Build
 
-> **思いつく → 作る → 動かす → 試す → 改善する**
+> **Idea → Build → Run → Try → Improve**
 
-- まず動くものを完成させ、使いながら改善する
-- テストと自動化で「壊れていないこと」を確認できる状態を保つ
-- 危険な機能は既定で無効にし、明示的に有効化したときだけ動かす
-- 完成したものはリリースして、実際に使える形で公開する
+- Get something working first, then improve it while using it
+- Keep tests and automation in place so "it still works" is verifiable
+- Keep dangerous features off by default; enable them only explicitly
+- Ship finished work as releases people can actually use
 
-## 📍 プロフィール
+## 📍 Profile
 
 |  |  |
 | --- | --- |
-| 👤 | **まぶ / Mabu** (`@i-mabu`) |
-| 📍 | **群馬県, 日本** |
+| 👤 | **Mabu** (`@i-mabu`) |
+| 📍 | **Gunma, Japan** |
 | 𝕏 | [@xx_mabu_xx](https://x.com/xx_mabu_xx) |
 | 🌐 | [mabu.vercel.app](https://mabu.vercel.app) |
 
-## 🤝 つながる
+## 🤝 Connect
 
 [![X](https://img.shields.io/badge/X-@xx__mabu__xx-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/xx_mabu_xx)
 
 ---
 
-<sub>思いついたら、まず作る。</sub>
+<sub>Got an idea? Build it first.</sub>

@@ -11,7 +11,7 @@ Discord Bot、防災情報システム、Webサービス、サーバー運用ツ
 [![X](https://img.shields.io/badge/X-@xx__mabu__xx-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/xx_mabu_xx)
 [![Web](https://img.shields.io/badge/Web-mabu.vercel.app-0f766e?style=for-the-badge&logo=vercel&logoColor=white)](https://mabu.vercel.app)
 
-**日本語** · [English](README.en.md)
+[English](README.md) | [日本語](README.ja.md)
 
 </div>
 
@@ -40,11 +40,12 @@ Discord Bot、防災情報システム、Webサービス、サーバー運用ツ
 | 🤖 [mabu-bots](https://github.com/mabu-bots) | Discord Bot の開発組織。コミュニティ運営・自動化Bot群 | `TypeScript` |
 | 🛡️ [atlas-earth-signal](https://github.com/atlas-earth-signal) | 防災情報システム「ATLAS」。地震・津波・天気等を集約し、Discord・Web・配信画面へ届ける | `TypeScript` |
 | 🚃 [trasyi](https://github.com/trasyi) | GPSと時刻表から列車の乗車状況を共有する、列車位置共有システム（hub + Web + Android） | `TypeScript` / `Kotlin` |
-| 🔊 nightcalm | Discordコミュニティ「夜凪」向けに5つのBot（VOICEVOX読み上げ・AI・サーバー自動化・公式サイト連携）が連携して動くBotシステム | `TypeScript` |
+| 🔊 [nightcalm](https://github.com/i-mabu/nightcalm)（公開済み） | Discordコミュニティ「夜凪」向けに5つのBot（VOICEVOX読み上げ・AI・サーバー自動化・公式サイト連携）が連携して動くBotシステム | `TypeScript` |
 | 🖥️ [sabakan](https://github.com/i-mabu/sabakan) | セルフホストのサーバー管理ポータル＋自己監視ガード（単一バイナリ配布） | `TypeScript` |
 | 🧰 [server-console](https://github.com/i-mabu/server-console) | 依存ゼロ（Python標準ライブラリのみ）のサーバー監視ポータル＋ガード | `Python` |
-| 📣 sabanpu | Discordサーバー活発化支援Bot（掲示板bump検知・リマインダー・話題投下） | `Python` |
+| 📣 [sabanpu](https://github.com/i-mabu/sabanpu)（公開済み） | Discordサーバー活発化支援Bot（掲示板bump検知・リマインダー・話題投下） | `Python` |
 | 📝 [Touwa Editor](https://github.com/i-mabu/touwa-editor) | Electron製デスクトップコードエディタ | `TypeScript` |
+| 🧺 [kigaketto](https://github.com/kigaketto) | 「気が利く道具を、ポケットに。」用途別の小さな道具をまとめたプロジェクト群（Windows常駐・ファイル・Discord/配信/創作・Android・開発/運用、全48道具） | `Python` / `HTML` / `Java` |
 
 [→ すべての公開リポジトリを見る](https://github.com/i-mabu?tab=repositories)
 
@@ -56,6 +57,7 @@ Discord Bot、防災情報システム、Webサービス、サーバー運用ツ
 | 🤖 [mabu-bots](https://github.com/mabu-bots) | Discord Bot の開発組織 |
 | 🛡️ [atlas-earth-signal](https://github.com/atlas-earth-signal) | 防災情報システム「ATLAS」の開発組織 |
 | 🚃 [trasyi](https://github.com/trasyi) | 列車位置共有システム「Trasyi」の開発組織 |
+| 🧺 [kigaketto](https://github.com/kigaketto) | 小さな便利道具のプロジェクト群「きがけっと」の開発組織 |
 
 ## 🎮 コミュニティ
 
