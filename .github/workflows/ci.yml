@@ -1,0 +1,38 @@
+# 📌 プロフィール用リポジトリの必須ファイルとMarkdown相対リンクを検査する
+name: CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate files and relative links
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, sys
+          from urllib.parse import unquote
+          root = pathlib.Path(".")
+          ok = True
+          for name in ("README.md", "README.ja.md", "LICENSE"):
+              if not (root / name).is_file():
+                  print(f"missing {name}"); ok = False
+          for md in root.rglob("*.md"):
+              if ".git" in md.parts:
+                  continue
+              for m in re.finditer(r"\[[^\]]*\]\(([^)\s]+)\)", md.read_text(encoding="utf-8")):
+                  url = m.group(1).strip("<>")
+                  if re.match(r"^(https?://|mailto:|#)", url):
+                      continue
+                  target = url.split("#")[0]
+                  if target and not (md.parent / unquote(target)).exists():
+                      print(f"broken link: {md} -> {url}"); ok = False
+          sys.exit(0 if ok else 1)
+          PY
